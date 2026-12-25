@@ -21,6 +21,43 @@ I build software, developer tools and experiments, mostly where **systems progra
 
 ---
 
+```yaml
+whoami:
+  role: builder
+  interests: [kernels, computer-vision, edge-ai, developer-tools]
+  style: simple first, fast second, documented always
+  status: learning in public
+```
+
+---
+
+## What I Explore
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Operating Systems</h3>
+      Boot process, memory management, scheduling, drivers and what happens between power-on and the first prompt.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Deep Learning</h3>
+      Training, evaluating and shrinking models so they run well outside a notebook.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Edge & Embedded</h3>
+      Small boards, tight memory budgets and real sensors.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Tools</h3>
+      Scripts, command-line utilities and automation that remove repetitive work.
+    </td>
+  </tr>
+</table>
+
+---
+
 ## How It Fits Together
 
 ```mermaid
@@ -53,12 +90,63 @@ flowchart LR
 
 ---
 
+<details>
+<summary><b>More tools in the kit</b></summary>
+<br>
+
+| Area | Tools |
+|---|---|
+| Data | NumPy, Pandas, Matplotlib, Jupyter |
+| Low level | NASM, GCC, GDB, GRUB, Limine, UEFI |
+| Hardware | Arduino, Raspberry Pi |
+| Web | React, Node.js, Tailwind, Vite |
+| Databases | SQLite, PostgreSQL, MySQL, MongoDB |
+
+</details>
+
+---
+
+## How I Work
+
+```mermaid
+flowchart LR
+    R["Read"] --> P["Prototype"] --> M["Measure"] --> I["Improve"] --> D["Document"]
+    I --> M
+```
+
+1. **Understand the problem** before choosing the tool.
+2. **Build the smallest version** that works.
+3. **Measure** before optimising.
+4. **Write it down** so the next person can follow.
+
+---
+
+## Learning Roadmap
+
+- [ ] Write a small kernel subsystem from scratch
+- [ ] Optimise a vision model for a low-power board
+- [ ] Publish a reusable developer tool
+- [ ] Contribute to an open-source project
+- [ ] Write a technical deep dive on something that was hard to learn
+
+---
+
 ## Goals
 
 - Share projects, source code and technical write-ups.
 - Keep documentation clear and useful.
 - Study other codebases and pick up better techniques.
 - Help others by answering questions and contributing fixes.
+
+---
+
+## Collaboration
+
+Issues and pull requests are welcome.
+
+- **Found a bug?** Open an issue with the steps to reproduce it.
+- **Have an idea?** Start a discussion before writing a large change.
+- **Sending a fix?** Keep it small and explain why it is needed.
 
 ---
 
